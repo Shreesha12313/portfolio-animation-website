@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="profileTitle">
+  <title id="profileTitle">Profile Photo Placeholder for Shree</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF7F2"/>
+      <stop offset="100%" stop-color="#FFE8D9"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF6B1A"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="24" fill="url(#bgGrad)"/>
+  <g stroke="#F97316" stroke-opacity="0.18" stroke-width="1.5" fill="none">
+    <circle cx="70" cy="70" r="32"/>
+    <circle cx="330" cy="90" r="46"/>
+    <line x1="70" y1="70" x2="200" y2="145"/>
+    <line x1="330" y1="90" x2="200" y2="145"/>
+    <line x1="65" y1="320" x2="200" y2="250"/>
+    <line x1="335" y1="315" x2="200" y2="250"/>
+  </g>
+  <circle cx="200" cy="145" r="56" fill="url(#accentGrad)" opacity="0.15"/>
+  <circle cx="200" cy="145" r="46" fill="#FFFFFF" stroke="#F97316" stroke-width="3"/>
+  <path d="M112 325c0-48.6 39.4-88 88-88s88 39.4 88 88" fill="#FFFFFF" stroke="#F97316" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="200" cy="136" r="18" fill="#F97316" opacity="0.85"/>
+  <path d="M168 184c8-12 20-18 32-18s24 6 32 18" stroke="#F97316" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <rect x="92" y="340" width="216" height="32" rx="16" fill="#FFFFFF" stroke="#FDBA74" stroke-width="1.5"/>
+  <text x="200" y="361" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#C2410C">PROFILE IMAGE PLACEHOLDER</text>
+</svg>

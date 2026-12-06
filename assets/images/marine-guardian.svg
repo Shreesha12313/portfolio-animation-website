@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="marineTitle">
+  <title id="marineTitle">Marine Guardian AI Project Placeholder</title>
+  <defs>
+    <linearGradient id="mgBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFBF8"/>
+      <stop offset="100%" stop-color="#FFEDD5"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="16" fill="url(#mgBg)"/>
+  <g stroke="#FB923C" stroke-opacity="0.25" stroke-width="1.5" fill="none">
+    <path d="M0 245 Q80 220 160 245 T320 245 T480 245 T640 245"/>
+    <path d="M0 275 Q80 250 160 275 T320 275 T480 275 T640 275"/>
+    <path d="M0 305 Q80 280 160 305 T320 305 T480 305 T640 305"/>
+  </g>
+  <circle cx="320" cy="150" r="78" fill="#FFFFFF" stroke="#F97316" stroke-width="2.5"/>
+  <circle cx="320" cy="150" r="54" fill="none" stroke="#FDBA74" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <circle cx="320" cy="150" r="28" fill="#FFF7ED" stroke="#EA580C" stroke-width="2"/>
+  <line x1="320" y1="150" x2="375" y2="112" stroke="#EA580C" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="375" cy="112" r="6" fill="#F97316"/>
+  <circle cx="278" cy="176" r="5" fill="#F97316"/>
+  <circle cx="348" cy="190" r="4" fill="#FB923C"/>
+  <rect x="200" y="294" width="240" height="30" rx="15" fill="#FFFFFF" stroke="#FDBA74" stroke-width="1.5"/>
+  <text x="320" y="314" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" letter-spacing="1" fill="#C2410C">MARINE GUARDIAN PREVIEW</text>
+</svg>

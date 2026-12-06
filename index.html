@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="SHREE AI PORTFOLIO — Portfolio of Shree, 2nd Year B.E. Artificial Intelligence and Machine Learning student at AIT Chikmagaluru." />
+  <title>SHREE AI PORTFOLIO | AI &amp; ML Engineering</title>
+
+  <!-- Modern Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Top Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Animated AI Neural Network Canvas Background -->
+  <canvas id="neural-bg" aria-hidden="true"></canvas>
+
+  <!-- Skip Link for Accessibility -->
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="top">
+    <div class="container nav-wrapper">
+      <a href="#home" class="brand" aria-label="SHREE AI PORTFOLIO Home">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="node-dot"></span>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">SHREE</span>
+          <span class="brand-sub">AI PORTFOLIO</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav"
+        aria-label="Toggle navigation menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link active" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#about">About Me</a></li>
+          <li><a class="nav-link" href="#education">Education</a></li>
+          <li><a class="nav-link" href="#skills">Technical Skills</a></li>
+          <li><a class="nav-link" href="#projects">My Projects</a></li>
+          <li><a class="nav-link" href="#certifications">Certifications</a></li>
+          <li><a class="nav-link" href="#achievements">Achievements</a></li>
+          <li><a class="nav-link nav-cta" href="#contact">Contact Me</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HOME / HERO SECTION -->
+    <section id="home" class="section hero-section">
+      <div class="container hero-grid">
+        <div class="card hero-main-card reveal">
+          <div class="eyebrow-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>2nd Year B.E. &bull; AI &amp; Machine Learning</span>
+          </div>
+
+          <h1 class="hero-title">
+            SHREE <span class="text-accent">AI PORTFOLIO</span>
+          </h1>
+
+          <p class="hero-lead">
+            Aspiring AI &amp; Machine Learning Engineer at <strong>AIT Chikmagaluru</strong>, focused on designing
+            intelligent systems and solving real-world problems using AI and technology.
+          </p>
+
+          <div class="hero-meta-grid">
+            <div class="meta-pill">
+              <span class="meta-label">Name</span>
+              <span class="meta-value">Shree</span>
+            </div>
+            <div class="meta-pill">
+              <span class="meta-label">Branch</span>
+              <span class="meta-value">AI &amp; ML</span>
+            </div>
+            <div class="meta-pill">
+              <span class="meta-label">Institution</span>
+              <span class="meta-value">AIT Chikmagaluru</span>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <span>Contact Me</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="card hero-profile-card reveal" aria-label="Profile overview card">
+          <div class="profile-image-frame">
+            <img src="./shreesha.png" alt="Shree - AI and Machine Learning Engineering student" width="400"
+              height="300" />
+          </div>
+
+          <div class="profile-card-body">
+            <div class="profile-status">
+              <span class="status-tag">Undergraduate Engineer</span>
+              <span class="mono-code">2nd Year B.E.</span>
+            </div>
+            <h2 class="profile-name">Shree</h2>
+            <p class="profile-role">Artificial Intelligence &amp; Machine Learning</p>
+            <p class="profile-note">
+              Building practical AI solutions across marine safety, civic intelligence, and smart public mobility.
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-panel reveal">
+          <div class="section-header">
+            <span class="section-kicker">01 / Profile</span>
+            <h2 class="section-title">About Me</h2>
+            <p class="section-subtitle">
+              Combining foundational machine learning theory with practical engineering to build impactful systems.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <article class="card card-padded reveal">
+              <div class="card-icon" aria-hidden="true">AI</div>
+              <h3 class="card-title">Engineering Focus</h3>
+              <p class="card-text">
+                I am <strong>Shree</strong>, a 2nd Year Bachelor of Engineering student specializing in
+                <strong>Artificial Intelligence and Machine Learning</strong> at <strong>AIT Chikmagaluru</strong>. My
+                core interest lies in solving real-world problems using AI and modern technology.
+              </p>
+              <p class="card-text">
+                From environmental protection to civic infrastructure and public transit intelligence, I enjoy
+                translating complex problem statements into structured, data-driven software solutions.
+              </p>
+            </article>
+
+            <article class="card card-padded reveal">
+              <div class="card-icon" aria-hidden="true">ML</div>
+              <h3 class="card-title">Core Principles</h3>
+              <ul class="structured-list">
+                <li>
+                  <span class="list-heading">Problem-First Architecture</span>
+                  <span class="list-desc">Grounding AI models in measurable real-world needs and usability.</span>
+                </li>
+                <li>
+                  <span class="list-heading">Clean &amp; Modular Code</span>
+                  <span class="list-desc">Writing maintainable, reproducible pipelines and interfaces.</span>
+                </li>
+                <li>
+                  <span class="list-heading">Continuous Learning</span>
+                  <span class="list-desc">Expanding depth in machine learning, algorithms, and applied systems.</span>
+                </li>
+              </ul>
+            </article>
+
+            <aside class="card card-padded profile-summary-card reveal">
+              <div class="card-icon" aria-hidden="true">ID</div>
+              <h3 class="card-title">Quick Snapshot</h3>
+              <dl class="snapshot-list">
+                <div class="snapshot-item">
+                  <dt>Name</dt>
+                  <dd>Shree</dd>
+                </div>
+                <div class="snapshot-item">
+                  <dt>Program</dt>
+                  <dd>2nd Year Bachelor of Engineering</dd>
+                </div>
+                <div class="snapshot-item">
+                  <dt>Specialization</dt>
+                  <dd>Artificial Intelligence &amp; Machine Learning</dd>
+                </div>
+                <div class="snapshot-item">
+                  <dt>College</dt>
+                  <dd>AIT Chikmagaluru</dd>
+                </div>
+                <div class="snapshot-item">
+                  <dt>Primary Interest</dt>
+                  <dd>Solving real-world problems using AI &amp; technology</dd>
+                </div>
+              </dl>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EDUCATION SECTION -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-panel reveal">
+          <div class="section-header">
+            <span class="section-kicker">02 / Academic Background</span>
+            <h2 class="section-title">Education</h2>
+            <p class="section-subtitle">
+              Academic foundation in Artificial Intelligence, Machine Learning, and Computer Science engineering.
+            </p>
+          </div>
+
+          <div class="education-grid">
+            <article class="card card-padded education-card reveal">
+              <div class="edu-header">
+                <div>
+                  <span class="badge-orange">Currently Pursuing &bull; 2nd Year</span>
+                  <h3 class="edu-degree">Bachelor of Engineering (B.E.)</h3>
+                  <p class="edu-branch">Artificial Intelligence and Machine Learning</p>
+                </div>
+                <div class="edu-institution-box">
+                  <span class="edu-label">Institution</span>
+                  <span class="edu-institution">AIT Chikmagaluru</span>
+                </div>
+              </div>
+
+              <div class="edu-divider"></div>
+
+              <div class="edu-details">
+                <h4 class="edu-subhead">Core Focus Areas</h4>
+                <div class="tag-group">
+                  <span class="chip">Machine Learning Foundations</span>
+                  <span class="chip">Data Structures &amp; Algorithms</span>
+                  <span class="chip">Linear Algebra &amp; Probability</span>
+                  <span class="chip">Python Programming</span>
+                  <span class="chip">Intelligent Systems Design</span>
+                  <span class="chip">Web Technologies</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="card card-padded reveal">
+              <span class="badge-muted">Pre-University / Earlier Education</span>
+              <h3 class="card-title" style="margin-top: 0.75rem;">Academic Record Placeholder</h3>
+              <p class="card-text">
+                Replace this block with your Pre-University (PUC / 12th) or Secondary School details, board name, and
+                completion year when ready for recruiter review.
+              </p>
+              <div class="placeholder-meta">
+                <span>Institution: [Your Pre-University College Name]</span>
+                <span>Year: [Completion Year]</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TECHNICAL SKILLS SECTION -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-panel reveal">
+          <div class="section-header">
+            <span class="section-kicker">03 / Capabilities</span>
+            <h2 class="section-title">Technical Skills</h2>
+            <p class="section-subtitle">
+              Core languages, AI/ML concepts, and engineering tools applied across projects and coursework.
+            </p>
+          </div>
+
+          <div class="skills-grid">
+            <article class="card card-padded skill-card reveal">
+              <div class="skill-card-head">
+                <span class="card-icon" aria-hidden="true">{ }</span>
+                <div>
+                  <h3 class="card-title">Programming &amp; Web</h3>
+                  <p class="skill-caption">Application &amp; UI engineering</p>
+                </div>
+              </div>
+              <div class="tag-group">
+                <span class="chip chip-accent">Python</span>
+                <span class="chip">HTML5</span>
+                <span class="chip">CSS3</span>
+                <span class="chip">JavaScript (ES6+)</span>
+                <span class="chip">SQL</span>
+                <span class="chip">C / Core Logic</span>
+              </div>
+            </article>
+
+            <article class="card card-padded skill-card reveal">
+              <div class="skill-card-head">
+                <span class="card-icon" aria-hidden="true">NN</span>
+                <div>
+                  <h3 class="card-title">AI &amp; Machine Learning</h3>
+                  <p class="skill-caption">Modeling &amp; intelligence workflows</p>
+                </div>
+              </div>
+              <div class="tag-group">
+                <span class="chip chip-accent">Supervised Learning</span>
+                <span class="chip">Unsupervised Learning</span>
+                <span class="chip">Data Preprocessing</span>
+                <span class="chip">Feature Engineering</span>
+                <span class="chip">Computer Vision Concepts</span>
+                <span class="chip">Predictive Analytics</span>
+              </div>
+            </article>
+
+            <article class="card card-padded skill-card reveal">
+              <div class="skill-card-head">
+                <span class="card-icon" aria-hidden="true">SYS</span>
+                <div>
+                  <h3 class="card-title">Tools &amp; Engineering</h3>
+                  <p class="skill-caption">Development &amp; workflow stack</p>
+                </div>
+              </div>
+              <div class="tag-group">
+                <span class="chip chip-accent">Git &amp; GitHub</span>
+                <span class="chip">VS Code</span>
+                <span class="chip">Jupyter Notebook</span>
+                <span class="chip">Responsive Design</span>
+                <span class="chip">REST API Concepts</span>
+                <span class="chip">Problem Solving</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. MY PROJECTS SECTION -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-panel reveal">
+          <div class="section-header-row">
+            <div class="section-header">
+              <span class="section-kicker">04 / Applied Engineering</span>
+              <h2 class="section-title">My Projects</h2>
+              <p class="section-subtitle">
+                Real-world AI concepts and systems designed for marine protection, civic responsiveness, and public
+                transit intelligence.
+              </p>
+            </div>
+
+            <div class="filter-bar" role="group" aria-label="Filter projects by domain">
+              <button type="button" class="filter-btn active" data-filter="all">All</button>
+              <button type="button" class="filter-btn" data-filter="safety">Marine &amp; Safety</button>
+              <button type="button" class="filter-btn" data-filter="civic">Civic AI</button>
+              <button type="button" class="filter-btn" data-filter="mobility">Smart Mobility</button>
+            </div>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Project 1: MARINE GUARDIAN -->
+            <article class="card project-card reveal" data-category="safety">
+              <div class="project-media">
+                <img src="assets/images/marine-guardian.svg" alt="Marine Guardian project preview placeholder"
+                  width="640" height="360" />
+                <span class="project-tag">Marine &amp; Environmental AI</span>
+              </div>
+
+              <div class="project-body">
+                <h3 class="project-title">MARINE GUARDIAN</h3>
+                <p class="project-desc">
+                  An AI-driven marine monitoring and safety intelligence concept aimed at detecting coastal hazards,
+                  environmental anomalies, and supporting maritime ecosystem protection.
+                </p>
+
+                <div class="tag-group">
+                  <span class="chip">AI Detection</span>
+                  <span class="chip">Environmental Tech</span>
+                  <span class="chip">Real-Time Alerts</span>
+                </div>
+
+                <div class="project-actions">
+                  <button type="button" class="btn btn-primary btn-sm view-project-btn" data-project="marine">
+                    View Project Brief
+                  </button>
+                  <span class="repo-placeholder">Repo: [Add GitHub URL]</span>
+                  <span class="repo-placeholder">[GitHub Repository Coming Soon</span]>
+                </div>
+            </article>
+
+            <!-- Project 2: CIVICSENSE AI -->
+            <article class="card project-card reveal" data-category="civic">
+              <div class="project-media">
+                <img src="assets/images/civicsense-ai.svg" alt="CivicSense AI project preview placeholder" width="640"
+                  height="360" />
+                <span class="project-tag">Civic Intelligence</span>
+              </div>
+
+              <div class="project-body">
+                <h3 class="project-title">CIVICSENSE AI</h3>
+                <p class="project-desc">
+                  An intelligent civic issue identification and prioritization system designed to streamline urban
+                  grievance reporting, classify infrastructure issues, and accelerate municipal action.
+                </p>
+
+                <div class="tag-group">
+                  <span class="chip">Classification AI</span>
+                  <span class="chip">Civic Tech</span>
+                  <span class="chip">Priority Routing</span>
+                </div>
+
+                <div class="project-actions">
+                  <button type="button" class="btn btn-primary btn-sm view-project-btn" data-project="civic">
+                    View Project Brief
+                  </button>
+                  <span class="repo-placeholder">Repo: [Add GitHub URL]</span>
+                  <span class="repo-placeholder">[GitHub Repository Coming Soon]</span>
+                </div>
+            </article>
+
+            <!-- Project 3: KSRTC SMART MOBILITY INTELLIGENCE -->
+            <article class="card project-card reveal" data-category="mobility">
+              <div class="project-media">
+                <img src="assets/images/ksrtc-mobility.svg"
+                  alt="KSRTC Smart Mobility Intelligence project preview placeholder" width="640" height="360" />
+                <span class="project-tag">Public Transit AI</span>
+              </div>
+
+              <div class="project-body">
+                <h3 class="project-title">KSRTC SMART MOBILITY INTELLIGENCE</h3>
+                <p class="project-desc">
+                  A smart public transport analytics and route intelligence initiative tailored for KSRTC mobility,
+                  focusing on demand forecasting, route efficiency, and commuter experience.
+                </p>
+
+                <div class="tag-group">
+                  <span class="chip">Demand Forecasting</span>
+                  <span class="chip">Transit Analytics</span>
+                  <span class="chip">Smart Mobility</span>
+                </div>
+
+                <div class="project-actions">
+                  <button type="button" class="btn btn-primary btn-sm view-project-btn" data-project="ksrtc">
+                    View Project Brief
+                  </button>
+                  <span class="repo-placeholder">Repo: [Add GitHub URL]</span>
+                  <span class="repo-placeholder">[GitHub Repository Coming Soon]</span>
+                </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CERTIFICATIONS SECTION -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-panel reveal">
+          <div class="section-header">
+            <span class="section-kicker">05 / Verified Learning</span>
+            <h2 class="section-title">Certifications</h2>
+            <p class="section-subtitle">
+              Structured credential cards ready to showcase verified AI, Machine Learning, and programming
+              certifications.
+            </p>
+          </div>
+
+          <div class="three-col-grid">
+            < <!-- CERTIFICATE 1 -->
+              <article class="card card-padded credential-card reveal">
+                <div class="credential-top">
+                  <span class="badge-orange">Certificate 01</span>
+                  <span class="mono-code">Completed</span>
+                </div>
+
+                <h3 class="card-title">Java Programming</h3>
+
+                <p class="credential-issuer">
+                  Issuing Organization: [Add Platform Name]
+                </p>
+
+                <p class="card-text">
+                  Course covering Java programming concepts and
+                  foundational software development skills.
+                </p>
+
+                <span class="credential-link-placeholder">
+                  Certificate URL: [Add Verification Link]
+                </span>
+              </article>
+
+              <!-- CERTIFICATE 2 -->
+              <article class="card card-padded credential-card reveal">
+                <div class="credential-top">
+                  <span class="badge-orange">Certificate 02</span>
+                  <span class="mono-code">Completed</span>
+                </div>
+
+                <h3 class="card-title">Introduction to Unix</h3>
+
+                <p class="credential-issuer">
+                  Issuing Organization: [Add Platform Name]
+                </p>
+
+                <p class="card-text">
+                  Course introducing Unix operating system fundamentals
+                  and basic command-line concepts.
+                </p>
+
+                <span class="credential-link-placeholder">
+                  Certificate URL: [Add Verification Link]
+                </span>
+              </article>
+              <article class="card card-padded credential-card reveal">
+                <div class="credential-top">
+                  <span class="badge-orange">Certification Slot 03</span>
+                  <span class="mono-code">[Year]</span>
+                </div>
+                <h3 class="card-title">[Add Certification Title]</h3>
+                <p class="credential-issuer">Issuing Organization: [Platform / Institution Name]</p>
+                <p class="card-text">
+                  Placeholder card for workshop or engineering certification records completed alongside your B.E.
+                  program.
+                </p>
+                <span class="credential-link-placeholder">Credential URL: [Add Verification Link]</span>
+              </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. ACHIEVEMENTS SECTION -->
+    <section id="achievements" class="section">
+      <div class="container">
+        <div class="section-panel reveal">
+          <div class="section-header">
+            <span class="section-kicker">06 / Milestones</span>
+            <h2 class="section-title">Achievements</h2>
+            <p class="section-subtitle">
+              Dedicated cards to highlight hackathons, technical competitions, academic honors, and leadership
+              milestones.
+            </p>
+          </div>
+
+          <div class="three-col-grid">
+            <article class="card card-padded achievement-card reveal">
+              <div class="achievement-head">
+                <span class="card-icon" aria-hidden="true">01</span>
+                <span class="badge-muted">Template Slot</span>
+              </div>
+              <h3 class="card-title">[Add Hackathon / Competition]</h3>
+              <p class="credential-issuer">Organizer / Event &bull; [Month, Year]</p>
+              <p class="card-text">
+                Describe your role, the problem solved, and the outcome or recognition earned once available.
+              </p>
+            </article>
+
+            <article class="card card-padded achievement-card reveal">
+              <div class="achievement-head">
+                <span class="card-icon" aria-hidden="true">02</span>
+                <span class="badge-muted">Template Slot</span>
+              </div>
+              <h3 class="card-title">[Add Technical Recognition]</h3>
+              <p class="credential-issuer">Organization / Campus &bull; [Month, Year]</p>
+              <p class="card-text">
+                Add details of project showcases, paper presentations, coding contests, or departmental honors here.
+              </p>
+            </article>
+
+            <article class="card card-padded achievement-card reveal">
+              <div class="achievement-head">
+                <span class="card-icon" aria-hidden="true">03</span>
+                <span class="badge-muted">Template Slot</span>
+              </div>
+              <h3 class="card-title">[Add Leadership / Milestone]</h3>
+              <p class="credential-issuer">Community / Club &bull; [Month, Year]</p>
+              <p class="card-text">
+                Highlight technical club contributions, open-source participation, or team coordination achievements.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CONTACT ME SECTION -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-panel reveal">
+          <div class="section-header">
+            <span class="section-kicker">07 / Connect</span>
+            <h2 class="section-title">Contact Me</h2>
+            <p class="section-subtitle">
+              Open to AI &amp; ML internships, collaborative engineering projects, and technical discussions.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <aside class="card card-padded contact-info-card reveal">
+              <h3 class="card-title">Direct Details</h3>
+              <p class="card-text">
+                Update the placeholder channels below with your verified email and developer profiles before publishing.
+              </p>
+
+              <div class="contact-list">
+                <div class="contact-item">
+                  <span class="contact-label">Institution</span>
+                  <span class="contact-value">AIT Chikmagaluru, Karnataka</span>
+                </div>
+                <div class="contact-item">
+                  <span class="contact-label">Email (Placeholder)</span>
+                  <span class="contact-value mono-code">[shreeshams143@gmail.com]</span>
+                </div>
+                <div class="contact-item">
+                  <span class="contact-label">LinkedIn (shreesha ms)pan>
+                    <span class="contact-value mono-code">[linkedin.com/in/your-profile]</span>
+                </div>
+                <div class="contact-item">
+                  <span class="contact-label">GitHub (Placeholder)</span>
+                  <span class="contact-value mono-code">
+                    <div [shreeshams12313]=""></div>
+                  </span>
+                </div>
+              </div>
+
+              <button type="button" class="btn btn-outline copy-btn" id="copyEmailBtn">
+                Copy Email Placeholder
+              </button>
+              <p class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></p>
+            </aside>
+
+            <div class="card card-padded contact-form-card reveal">
+              <h3 class="card-title">Send a Message</h3>
+              <form id="contactForm" class="contact-form" novalidate>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="senderName">Your Name</label>
+                    <input type="text" id="senderName" name="senderName" placeholder="Recruiter or Collaborator Name"
+                      required />
+                  </div>
+                  <div class="form-group">
+                    <label for="senderEmail">Email Address</label>
+                    <input type="email" id="senderEmail" name="senderEmail" placeholder="name@company.com" required />
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="messageSubject">Subject</label>
+                  <input type="text" id="messageSubject" name="messageSubject"
+                    placeholder="Internship Opportunity / Project Collaboration" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="messageBody">Message</label>
+                  <textarea id="messageBody" name="messageBody" rows="5" placeholder="Write your message here..."
+                    required></textarea>
+                </div>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary">
+                    <span>Send Message</span>
+                    <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+                  </button>
+                  <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="projectModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="card modal-card">
+      <div class="modal-header">
+        <div>
+          <span class="badge-orange" id="modalCategory">Project Domain</span>
+          <h3 class="modal-title" id="modalTitle">Project Title</h3>
+        </div>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close project brief">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-summary" id="modalSummary"></p>
+        <div class="modal-columns">
+          <div class="modal-box">
+            <h4>Problem Focus</h4>
+            <p id="modalProblem"></p>
+          </div>
+          <div class="modal-box">
+            <h4>AI &amp; Tech Approach</h4>
+            <p id="modalApproach"></p>
+          </div>
+        </div>
+        <div class="modal-tags" id="modalTags"></div>
+      </div>
+      <div class="modal-footer">
+        <span class="repo-placeholder">Update this modal inside <code>script.js</code> with your live demo &amp; GitHub
+          links.</span>
+        <button type="button" class="btn btn-primary btn-sm" id="modalDoneBtn">Close Brief</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">SHREE AI PORTFOLIO</p>
+        <p class="footer-sub">2nd Year B.E. Artificial Intelligence &amp; Machine Learning &bull; AIT Chikmagaluru</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a href="#top" class="btn btn-outline btn-sm">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
