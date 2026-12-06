@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rayhan Aditya — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=7">
+</head>
+
+<body>
+  <!-- Fixed Center Scroll Animation Stage (kept in front, unobstructed) -->
+  <div class="sticky-stage" aria-hidden="true">
+    <div class="frame-wrap">
+      <img id="sequenceFrame" src="frames/frame_0000.jpg" alt="Scroll-controlled frame-by-frame animation">
+    </div>
+  </div>
+
+  <!-- Subtle bottom scroll progress -->
+  <div class="progress-track" aria-hidden="true"><span id="progressBar"></span></div>
+  <p class="frame-counter" id="frameCounter">1 / 190</p>
+
+  <!-- All portfolio sections positioned cleanly around the center figure -->
+  <main class="portfolio-overlay">
+    <!-- 1. HERO -->
+    <section class="section hero" id="top" aria-label="Hero introduction">
+      <div class="hero-backdrop-word" aria-hidden="true">PORTFOLIO</div>
+      <header class="top-bar">
+        <div class="role-tag">
+          <span class="accent">WEB DESIGNER</span>
+          <span>DIGITAL CREATOR</span>
+        </div>
+        <div class="center-gap" aria-hidden="true"></div>
+        <a class="availability-pill" href="#contact">
+          <span>AVAILABLE FOR FREELANCE</span>
+          <span class="star" aria-hidden="true">✦</span>
+        </a>
+      </header>
+
+      <div class="flank-grid hero-grid">
+        <div class="wing-left hero-left">
+          <p class="script-hello">Hello, I'm</p>
+          <h1 class="hero-name">RAYHAN<br>ADITYA</h1>
+          <p class="hero-subtitle">WEB DESIGNER &amp;<br>UI/UX CREATOR</p>
+          <p class="hero-bio">
+            I design and build stylish, user-focused web experiences that combine
+            creativity with strategy. Passionate about clean design, smooth
+            interactions, and details that make a difference.
+          </p>
+          <p class="worldwide">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <path
+                d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+            </svg>
+            <span>AVAILABLE WORLDWIDE</span>
+          </p>
+        </div>
+
+        <div class="center-lane" aria-hidden="true"></div>
+
+        <div class="wing-right hero-right">
+          <div class="tagline-box">
+            <span class="circle-star" aria-hidden="true">✦</span>
+            <p>Turning ideas into powerful digital experiences.</p>
+          </div>
+
+          <ul class="stats-list">
+            <li>
+              <strong>3+</strong>
+              <span>YEARS<br>EXPERIENCE</span>
+            </li>
+            <li>
+              <strong>40+</strong>
+              <span>PROJECTS<br>COMPLETED</span>
+            </li>
+            <li>
+              <strong>20+</strong>
+              <span>HAPPY<br>CLIENTS</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SELECTED PROJECTS -->
+    <section class="section projects" id="projects" aria-label="Selected projects">
+      <div class="flank-grid projects-flank">
+        <!-- Left wing: Title + Featured Project 01 -->
+        <div class="wing-left projects-left">
+          <div class="section-head">
+            <p class="section-kicker">PORTFOLIO HIGHLIGHTS</p>
+            <h2>SELECTED PROJECTS</h2>
+          </div>
+
+          <article class="project-card project-featured">
+            <div class="project-preview preview-veloce">
+              <div class="preview-top">
+                <span>VELOCE</span>
+                <span>SHOP · SPECS · DEALERS</span>
+              </div>
+              <div class="preview-body">
+                <span class="preview-kicker">VELOCE</span>
+                <h3>BICYCLE</h3>
+                <p>RIDE BEYOND LIMITS</p>
+              </div>
+            </div>
+            <div class="project-meta">
+              <span class="project-num">01</span>
+              <div class="project-titles">
+                <h3>VELOCE BIKES</h3>
+                <p>E-COMMERCE WEBSITE</p>
+              </div>
+              <span class="project-arrow" aria-hidden="true">→</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="center-lane" aria-hidden="true"></div>
+
+        <!-- Right wing: View all + Projects 02 & 03 -->
+        <div class="wing-right projects-right">
+          <div class="right-head">
+            <a class="head-link" href="#contact">VIEW ALL PROJECTS <span aria-hidden="true">→</span></a>
+          </div>
+
+          <article class="project-card project-compact">
+            <div class="project-preview preview-woodcraft">
+              <div class="preview-top">
+                <span>WOODCRAFT</span>
+                <span>COLLECTION · ABOUT</span>
+              </div>
+              <div class="preview-body">
+                <h3>Timeless Crafted Furniture</h3>
+              </div>
+            </div>
+            <div class="project-meta">
+              <span class="project-num">02</span>
+              <div class="project-titles">
+                <h3>WOODCRAFT</h3>
+                <p>FURNITURE WEBSITE</p>
+              </div>
+              <span class="project-arrow" aria-hidden="true">→</span>
+            </div>
+          </article>
+
+          <article class="project-card project-compact">
+            <div class="project-preview preview-urbanic">
+              <div class="preview-top">
+                <span>URBANIC</span>
+                <span>EDITORIAL · ISSUE 09</span>
+              </div>
+              <div class="project-body-inline">
+                <h3>STAY AHEAD IN STYLE</h3>
+              </div>
+            </div>
+            <div class="project-meta">
+              <span class="project-num">03</span>
+              <div class="project-titles">
+                <h3>URBANIC</h3>
+                <p>FASHION MAGAZINE</p>
+              </div>
+              <span class="project-arrow" aria-hidden="true">→</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EDUCATION & SKILLS / WORK PROCESS / QUOTE -->
+    <section class="section credentials" id="about" aria-label="Education, skills, and work process">
+      <div class="flank-grid credentials-flank">
+        <!-- Left wing: Education & Skills -->
+        <div class="wing-left panel panel-edu">
+          <h2>EDUCATION &amp; SKILLS</h2>
+
+          <p class="sub-label">EDUCATION</p>
+          <div class="edu-list">
+            <div class="edu-item">
+              <div class="edu-row">
+                <h3>B.Sc. in Visual Communication Design</h3>
+                <span class="edu-year">2018 - 2022</span>
+              </div>
+              <p>Binus University</p>
+            </div>
+            <div class="edu-item">
+              <div class="edu-row">
+                <h3>UI/UX Design Certification</h3>
+                <span class="edu-year">2023</span>
+              </div>
+              <p>Google Career Certificates</p>
+            </div>
+          </div>
+
+          <p class="sub-label">SKILLS</p>
+          <ul class="skills-grid">
+            <li>WEB DESIGN</li>
+            <li>UI/UX DESIGN</li>
+            <li>FIGMA</li>
+            <li>FRAMER</li>
+            <li>ADOBE XD</li>
+            <li>PHOTOSHOP</li>
+            <li>WEBFLOW</li>
+            <li>HTML / CSS</li>
+            <li>JAVASCRIPT</li>
+            <li>GSAP ANIMATION</li>
+            <li>SEO BASICS</li>
+          </ul>
+        </div>
+
+        <div class="center-lane" aria-hidden="true"></div>
+
+        <!-- Right wing: Work Process + Quote -->
+        <div class="wing-right credentials-right">
+          <div class="panel panel-process">
+            <h2>WORK PROCESS</h2>
+            <ol class="process-list">
+              <li>
+                <span class="step-num">01</span>
+                <span class="step-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="m21 21-4.35-4.35" />
+                  </svg>
+                </span>
+                <div class="step-copy">
+                  <h3>DISCOVER</h3>
+                  <p>Understanding goals, audience, and project requirements.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-num">02</span>
+                <span class="step-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2h6c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z" />
+                  </svg>
+                </span>
+                <div class="step-copy">
+                  <h3>IDEATE</h3>
+                  <p>Planning, wireframing, and creating the right concept.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-num">03</span>
+                <span class="step-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z" />
+                  </svg>
+                </span>
+                <div class="step-copy">
+                  <h3>DESIGN</h3>
+                  <p>Crafting visual design with a focus on user experience.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-num">04</span>
+                <span class="step-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="m8 9-4 3 4 3M16 9l4 3-4 3M13 5l-2 14" />
+                  </svg>
+                </span>
+                <div class="step-copy">
+                  <h3>DEVELOP</h3>
+                  <p>Building fast, responsive, and high-performing websites.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-num">05</span>
+                <span class="step-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M22 2 11 13M22 2l-7 20-4-9-9-4Z" />
+                  </svg>
+                </span>
+                <div class="step-copy">
+                  <h3>DELIVER</h3>
+                  <p>Testing, optimizing, and launching with perfection.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <aside class="panel panel-quote">
+            <div class="quote-top">
+              <span class="quote-mark" aria-hidden="true">“</span>
+              <blockquote>
+                Good design is not just how it looks, but how it works.
+              </blockquote>
+            </div>
+            <div class="quote-bottom">
+              <p class="signature">Rayhan</p>
+              <p class="quote-note">LET'S CREATE SOMETHING GREAT TOGETHER. <span class="plus"
+                  aria-hidden="true">+</span></p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. MODERN ENQUIRY FORM -->
+    <section class="section enquiry" id="enquiry" aria-label="Project enquiry">
+      <div class="flank-grid enquiry-flank">
+        <div class="wing-left enquiry-left">
+          <p class="section-kicker">PROJECT INQUIRY</p>
+          <h2>SEND AN<br>ENQUIRY <span class="star" aria-hidden="true">✦</span></h2>
+          <p class="enquiry-desc">
+            Have a website, UI/UX redesign, or interactive scroll experience in mind?
+            Share your project goals and I'll reply with next steps within 24 hours.
+          </p>
+          <ul class="enquiry-highlights">
+            <li>
+              <span>RESPONSE TIME</span>
+              <strong>Within 24 Hours</strong>
+            </li>
+            <li>
+              <span>ENGAGEMENT</span>
+              <strong>Freelance &amp; Retainer</strong>
+            </li>
+          </ul>
+        </div>
+
+        <div class="center-lane" aria-hidden="true"></div>
+
+        <div class="wing-right enquiry-right">
+          <form class="enquiry-card" id="enquiryForm" novalidate>
+            <div class="form-row-2">
+              <div class="field">
+                <label for="enquiryName">YOUR NAME</label>
+                <input id="enquiryName" name="name" type="text" placeholder="Alex Morgan" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="enquiryEmail">EMAIL ADDRESS</label>
+                <input id="enquiryEmail" name="email" type="email" placeholder="alex@studio.com" autocomplete="email" required>
+              </div>
+            </div>
+
+            <div class="field">
+              <span class="field-label">SERVICE NEEDED</span>
+              <div class="service-chips" role="group" aria-label="Service needed">
+                <label class="chip">
+                  <input type="checkbox" name="service" value="Web Design" checked>
+                  <span>WEB DESIGN</span>
+                </label>
+                <label class="chip">
+                  <input type="checkbox" name="service" value="UI/UX Design">
+                  <span>UI/UX DESIGN</span>
+                </label>
+                <label class="chip">
+                  <input type="checkbox" name="service" value="Framer / Webflow">
+                  <span>FRAMER / WEBFLOW</span>
+                </label>
+                <label class="chip">
+                  <input type="checkbox" name="service" value="Scroll Animation">
+                  <span>SCROLL ANIMATION</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="enquiryBudget">ESTIMATED BUDGET</label>
+              <select id="enquiryBudget" name="budget">
+                <option value="">Select project budget (optional)</option>
+                <option value="$1,000 – $3,000">$1,000 – $3,000</option>
+                <option value="$3,000 – $7,500">$3,000 – $7,500</option>
+                <option value="$7,500+">$7,500+</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="enquiryMessage">PROJECT DETAILS</label>
+              <textarea id="enquiryMessage" name="message" rows="3" placeholder="Tell me about your goals, timeline, and scope..." required></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="submit-btn">
+                <span>SEND ENQUIRY</span>
+                <span class="submit-arrow" aria-hidden="true">→</span>
+              </button>
+              <p class="form-status" id="enquiryStatus" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. LET'S WORK TOGETHER -->
+    <section class="section contact" id="contact" aria-label="Contact">
+      <div class="flank-grid contact-flank">
+        <div class="wing-left contact-left">
+          <h2>LET'S WORK<br>TOGETHER <span class="star" aria-hidden="true">✦</span></h2>
+          <p class="contact-desc">
+            I'm currently open for new projects and collaborations. Let's create
+            something amazing that drives results.
+          </p>
+          <a class="cta-row" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'}); return false;">
+            <span class="cta-circle" aria-hidden="true">↑</span>
+            <span>BACK TO TOP · AVAILABLE FOR FREELANCE</span>
+          </a>
+        </div>
+
+        <div class="center-lane" aria-hidden="true"></div>
+
+        <div class="wing-right contact-right">
+          <ul class="contact-list">
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m22 7-10 6L2 7" />
+                </svg>
+              </span>
+              <a href="mailto:hello@rayhanaditya.com">hello@rayhanaditya.com</a>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="12" r="10" />
+                  <path
+                    d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                </svg>
+              </span>
+              <span>www.rayhanaditya.com</span>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+              </span>
+              <a href="tel:+6281234567890">+62 812 3456 7890</a>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z" />
+                  <circle cx="12" cy="11" r="2.2" />
+                </svg>
+              </span>
+              <span>Jakarta, Indonesia</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    window.FRAME_COUNT = 190;
+    window.FRAME_FPS = 24.0;
+    window.ENQUIRY_ENDPOINT = 'https://script.google.com/macros/s/AKfycbyoaw5fzq_vKqSVkcHi8Uuw7-TF4SdmyyQudIhwoH6giw5H3_YF6fSeGkTLiub_85z10g/exec';
+  </script>
+  <script src="script.js?v=7"></script></script>
+</body>
+
+</html>
