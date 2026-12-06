@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scroll Frame Animation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section class="intro">
+      <p class="eyebrow">SCROLL EXPERIENCE</p>
+      <h1>A moment in motion.</h1>
+      <p>Scroll down to play the animation frame by frame.</p>
+      <span class="scroll-hint">SCROLL ↓</span>
+    </section>
+
+    <section class="sequence" aria-label="Scroll-controlled video animation">
+      <div class="sticky-stage">
+        <div class="frame-wrap">
+          <img id="sequenceFrame" src="frames/frame_0000.jpg"
+               alt="Frame-by-frame animation of a man adjusting his glasses and posing">
+        </div>
+        <div class="progress-track"><span id="progressBar"></span></div>
+        <p class="frame-counter" id="frameCounter">1 / 190</p>
+      </div>
+    </section>
+
+    <section class="outro">
+      <h2>End of sequence</h2>
+      <p>Scroll up to replay the motion.</p>
+      <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'}); return false;">Back to top ↑</a>
+    </section>
+  </main>
+  <script>
+    window.FRAME_COUNT = 190;
+    window.FRAME_FPS = 24.0;
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
